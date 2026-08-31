@@ -54,6 +54,7 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 - Interactive risk-visualisation dashboard to support credit decisioning and risk scoring
 - Class-imbalanced data handling with performance metrics (precision, recall, ROC-AUC)
 - **Stack**: Python, scikit-learn, Tableau, SQL
+- **[View Repository](https://github.com/singhm8755/loan-default-prediction)**
 
 ---
 
@@ -64,6 +65,7 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 - Deployed scalable ETL pipelines processing **100+ daily scrapes** with automated database sync
 - **95% accuracy** for real-time price comparison and e-commerce data extraction
 - **Stack**: Python, REST APIs, Flask, databases, ETL/ELT pipelines
+- **[View Repository](https://github.com/singhm8755/multiscraper)**
 
 ---
 
