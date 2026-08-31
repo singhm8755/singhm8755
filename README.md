@@ -11,9 +11,10 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 **What I focus on:**
 - Predictive modeling & machine learning (ensemble methods, deep learning, risk scoring)
 - Data engineering & ETL pipelines (Python, SQL, Apache Spark, AWS)
+- Geospatial & location-based analytics (Haversine distance, OSRM, Folium)
 - Bridging predictive models and business decisions
 - Class imbalance handling, threshold tuning, cost-sensitive learning
-- Python data science stack (pandas, scikit-learn, XGBoost, LSTM)
+- Python data science stack (pandas, scikit-learn, XGBoost, LSTM, Streamlit)
 
 **Currently available for:** Data Scientist, ML Engineer, Analytics Engineer, and junior/mid-level data science roles across the UK.
 
@@ -35,14 +36,28 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 
 ---
 
+### 🗺️ **Postcode Router — Geospatial Delivery Optimization**
+**Streamlit app for service area mapping & route optimization**
+
+- Engineered **Streamlit-based postcode router** for delivery service coverage mapping
+- **Vectorised Haversine distance calculations** (NumPy) to filter 40,000+ postcodes against geodesic radius
+- **OSRM Docker integration** for true road distance calculations and drivable postcode identification
+- **Interactive Folium maps** with real-time progress tracking, CSV export, sub-second query performance
+- Deployed for operational route optimization at Aladdin's delivery service
+- **Stack**: Python, Streamlit, NumPy, Folium, OSRM Docker, pandas
+- **[View Repository](https://github.com/singhm8755/postcode-router)**
+
+---
+
 ### 🌍 **Air Quality Index Prediction**
 **Real-world environmental ML with 99.82% accuracy**
 
+- Engineered **LSTM model** forecasting Air Quality Index metrics (RMSE < 12) with real-time API integration
 - Trained **Random Forest + Gradient Boosting** models on air quality datasets
 - **99.82% prediction accuracy** on pollution level classification
 - **Flask web deployment** for real-time inference and API integration
 - Feature importance analysis + model comparison on evaluation metrics
-- **Stack**: Python, scikit-learn, Flask, pandas, NumPy
+- **Stack**: Python, scikit-learn, LSTM, Flask, pandas, NumPy
 - **[View Repository](https://github.com/singhm8755/air-quality-prediction)**
 
 ---
@@ -97,21 +112,23 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 ### 🚀 Data Engineering & Cloud
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=ffffff)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=ffffff)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=ffffff)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=ffffff)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=ffffff)
 
-**Core Skills**: ETL/ELT pipelines, REST APIs, big data tools (Spark, Hadoop), AWS, version control, API integration, reproducible notebooks
+**Core Skills**: ETL/ELT pipelines, REST APIs, big data tools (Spark, Hadoop), AWS, Streamlit web apps, version control, API integration, reproducible notebooks
 
 ---
 
 ### 📈 Visualization & BI
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=ffffff)
+![Folium](https://img.shields.io/badge/Folium-77B900?style=for-the-badge&logoColor=ffffff)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=ffffff)
 ![Seaborn](https://img.shields.io/badge/Seaborn-44B78B?style=for-the-badge&logoColor=ffffff)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B4472C?style=for-the-badge&logo=microsoft-powerpoint&logoColor=ffffff)
 
-**Core Skills**: Dashboard design, statistical visualization, confusion matrices, ROC curves, business intelligence, data storytelling
+**Core Skills**: Dashboard design, geospatial visualization, statistical visualization, confusion matrices, ROC curves, business intelligence, data storytelling
 
 ---
 
@@ -130,6 +147,12 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 ---
 
 ## 💼 Work Experience
+
+**Manager** — Aladdin's (Rugeley, UK) | Jun 2025 – Jul 2026
+- Managed order assignments to drivers based on optimal route planning, ensuring timely deliveries and efficient fleet utilisation
+- Coordinated kitchen operations by monitoring order queue, managing food preparation timing and quality standards
+- Managed inventory control and stock levels, implementing efficient procurement processes to minimize waste
+- Engineered Streamlit-based postcode router for delivery service coverage mapping with geospatial analytics
 
 **AI Research Fellow** — Klarbook, Inc. (Remote, USA) | Jul 2025 – Sep 2025
 - Conducted AI readiness surveys and workflow analyses, extracting and quantitatively analyzing survey data (80% completion rate)
@@ -166,4 +189,4 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 
 **📍 Coventry/Birmingham, UK | Graduate Visa (valid until Aug 2028, no sponsorship required)**
 
-**💡 Always interested in:** Data science challenges, ML engineering roles, fintech, e-commerce, and building scalable data solutions.
+**💡 Always interested in:** Data science challenges, ML engineering roles, fintech, e-commerce, geospatial analytics, and building scalable data solutions.
