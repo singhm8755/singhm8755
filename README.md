@@ -4,16 +4,18 @@
 
 ## 👋 About Me
 
-I'm a **Data Scientist & Machine Learning Engineer** based in the UK (Graduate Visa, valid until Aug 2028) with an **MSc in Data Science** from Coventry University.
+I'm a **Data Scientist & Machine Learning Engineer** based in the UK (Birmingham/Coventry) with an **MSc in Data Science** from Coventry University and hands-on experience building ML models, ETL pipelines, and analytics dashboards.
 
-I build **end-to-end ML pipelines** that solve real business problems — from imbalanced classification and feature engineering to model deployment and measurable business impact.
+I build **end-to-end ML solutions** that solve real business problems — from imbalanced classification and feature engineering to model deployment and measurable business impact.
 
 **What I focus on:**
-- Building ML models that **ship** (not just high accuracy metrics)
+- Predictive modeling & machine learning (ensemble methods, deep learning, risk scoring)
+- Data engineering & ETL pipelines (Python, SQL, Apache Spark, AWS)
 - Bridging predictive models and business decisions
 - Class imbalance handling, threshold tuning, cost-sensitive learning
-- Python data science stack (pandas, scikit-learn, XGBoost)
-- SQL + analytics thinking
+- Python data science stack (pandas, scikit-learn, XGBoost, LSTM)
+
+**Currently available for:** Data Scientist, ML Engineer, Analytics Engineer, and junior/mid-level data science roles across the UK.
 
 ---
 
@@ -23,13 +25,13 @@ I build **end-to-end ML pipelines** that solve real business problems — from i
 **Predicting e-commerce returns + quantifying business impact**
 
 - **120,000 synthetic transactions** from 12,000 customers
-- **XGBoost classification model** (F1: 0.50, ROC-AUC: 0.67) with SMOTE oversampling
+- **XGBoost classification model** (F1: 0.50, ROC-AUC: 0.67) with SMOTE oversampling for imbalanced data
 - **Threshold tuning** for business trade-offs between recall and specificity
 - **CLV integration**: predicted return probabilities → customer-level profitability modeling
 - **Business impact**: targeted intervention → **£0.49M portfolio CLV uplift**, £0.54M return cost reduction
 - Full reproducible pipeline: data generation → EDA → modeling → financial impact
 - **Stack**: Python, scikit-learn, XGBoost, pandas, matplotlib, Jupyter
-- **[View Repository](https://github.com/singhm8755/7150CEM-Ecommerce-Returns-CLV)** | **[Dissertation PDF](https://github.com/singhm8755/7150CEM-Ecommerce-Returns-CLV)**
+- **[View Repository](https://github.com/singhm8755/7150CEM-Ecommerce-Returns-CLV)**
 
 ---
 
@@ -38,10 +40,30 @@ I build **end-to-end ML pipelines** that solve real business problems — from i
 
 - Trained **Random Forest + Gradient Boosting** models on air quality datasets
 - **99.82% prediction accuracy** on pollution level classification
-- **Flask web deployment** for real-time inference
+- **Flask web deployment** for real-time inference and API integration
 - Feature importance analysis + model comparison on evaluation metrics
 - **Stack**: Python, scikit-learn, Flask, pandas, NumPy
 - **[View Repository](https://github.com/singhm8755/air-quality-prediction)**
+
+---
+
+### 💳 **Loan Default Prediction Model**
+**Credit risk scoring with 88% accuracy**
+
+- Built ensemble ML classifier predicting loan defaults with **88% accuracy** on financial datasets
+- Interactive risk-visualisation dashboard to support credit decisioning and risk scoring
+- Class-imbalanced data handling with performance metrics (precision, recall, ROC-AUC)
+- **Stack**: Python, scikit-learn, Tableau, SQL
+
+---
+
+### 🌐 **MultiScraper — Multi-Tool Web Scraping Platform**
+**Scalable ETL for e-commerce data extraction**
+
+- Co-built a multi-tool web scraping platform with backend architecture, scraping engine and REST APIs
+- Deployed scalable ETL pipelines processing **100+ daily scrapes** with automated database sync
+- **95% accuracy** for real-time price comparison and e-commerce data extraction
+- **Stack**: Python, REST APIs, Flask, databases, ETL/ELT pipelines
 
 ---
 
@@ -53,78 +75,93 @@ I build **end-to-end ML pipelines** that solve real business problems — from i
 ![XGBoost](https://img.shields.io/badge/XGBoost-1F77B4?style=for-the-badge&logo=xgboost&logoColor=ffffff)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=ffffff)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=ffffff)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=ffffff)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=ffffff)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter&logoColor=ffffff)
 
-**Core Skills**: Classification, imbalanced learning, hyperparameter tuning (GridSearchCV), feature engineering, ensemble methods, cross-validation, ROC/AUC analysis, SMOTE/ADASYN
+**Core Skills**: Classification, imbalanced learning, hyperparameter tuning (GridSearchCV), feature engineering, ensemble methods, LSTM/deep learning, cross-validation, ROC/AUC analysis, SMOTE/ADASYN, credit risk scoring
 
 ---
 
 ### 📊 Data & SQL
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=ffffff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=ffffff)
+![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=ffffff)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=ffffff)
 
-**Core Skills**: Data cleaning & validation, exploratory data analysis (EDA), SQL aggregation, window functions, data storytelling
+**Core Skills**: Data cleaning & validation, exploratory data analysis (EDA), SQL aggregation, window functions, database design, data storytelling, AS/400
 
 ---
 
-### 🚀 Backend & Deployment
+### 🚀 Data Engineering & Cloud
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=ffffff)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=ffffff)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=ffffff)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=ffffff)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=ffffff)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=ffffff)
 
-**Core Skills**: RESTful APIs, model serving, version control, reproducible Jupyter notebooks, documentation
-
----
-
-### 📈 Analytics & Business Impact
-- **Statistical Analysis**: Hypothesis testing, correlation analysis, t-tests
-- **Business Metrics**: Customer Lifetime Value (CLV), ROI analysis, risk segmentation
-- **Scenario Modeling**: Policy simulation, sensitivity analysis, financial impact quantification
-- **Visualization**: Confusion matrices, ROC curves, distribution analysis, CLV comparisons
+**Core Skills**: ETL/ELT pipelines, REST APIs, big data tools (Spark, Hadoop), AWS, version control, API integration, reproducible notebooks
 
 ---
 
-## 🎓 Education
+### 📈 Visualization & BI
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=ffffff)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=ffffff)
+![Seaborn](https://img.shields.io/badge/Seaborn-44B78B?style=for-the-badge&logoColor=ffffff)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B4472C?style=for-the-badge&logo=microsoft-powerpoint&logoColor=ffffff)
 
-**MSc Data Science** — Coventry University (2024–2025)
+**Core Skills**: Dashboard design, statistical visualization, confusion matrices, ROC curves, business intelligence, data storytelling
+
+---
+
+## 🎓 Education & Certifications
+
+**MSc Data Science** — Coventry University (May 2025 – May 2026)
 - Dissertation: "Predicting Return Risk and Its Impact on Customer Lifetime Value in E-commerce"
-- Modules: Advanced Machine Learning, Data Science Project, Statistical Methods, Business Analytics
+- Modules: Programming for Data Science, Machine Learning, Big Data Analytics, Data Visualisation, Data Management Systems
 
-**Bachelor of Computer Applications (BCA)** — India
-- Foundation in programming, databases, and software development
+**Bachelor of Computer Applications** — IEC University, India (Jul 2017 – Aug 2020)
 
----
-
-## 🏢 Work Experience
-
-- **Just Eat Courier** — Delivery & logistics (UK)
-- **Internships & Projects** — Data analysis, ML model development
+**Certifications:**
+- 🏆 **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — Oracle (Nov 2025)
+- 🎓 **Intro to Machine Learning** — Kaggle (Oct 2025)
 
 ---
 
-## 💡 What I'm Looking For
+## 💼 Work Experience
 
-**Roles**: Data Scientist, ML Engineer, Analytics Engineer, Junior Data Science roles
+**AI Research Fellow** — Klarbook, Inc. (Remote, USA) | Jul 2025 – Sep 2025
+- Conducted AI readiness surveys and workflow analyses, extracting and quantitatively analyzing survey data (80% completion rate)
+- Identified key inefficiencies for the 2025 AI Ops Benchmark Report
+- Co-authored report sections delivering actionable industry insights for AI integration
+- Collaborated with global student cohort on AI integration in business restructuring; presented at international conferences
 
-**Industries**: E-commerce, fintech, retail, SaaS, tech
+**Developer & Project Coordinator** — Kinzin Assist Private Limited (New Delhi, India) | Feb 2023 – Dec 2024
+- Integrated analytics instrumentation and dashboards to extract and visualize user behavior data → **20% increase in engagement**
+- Engineered Python-based bulk emailer tool → **30% expansion in campaign reach**, **40% reduction in dispatch time**
+- Led project lifecycles as primary client contact, achieving **95% on-time delivery** and **90%+ client satisfaction**
+- Designed responsive, cross-platform web applications → **25% increase in mobile traffic**
 
-**What matters to me**: 
-- Real data, real problems, real impact
-- Continuous learning environment
-- Teams that value reproducibility and rigorous evaluation
+**Marketing Head** — VD&D (Ghaziabad, India) | Jun 2020 – Jan 2023
+- Analyzed e-commerce data from Amazon, Flipkart, Meesho, Shopee using Python & SQL to refine sales strategies
+- Applied traffic pattern and behavior analytics → **20% increase in user engagement**
+- Managed inventory analytics and process improvements → **10% improvement in operational efficiency and stock control**
+
+**Subject Matter Expert** — Etisal International (Gurugram, India) | Jun 2015 – Jan 2017
+- Strengthened international client relationships across Singapore and Dubai
+- Collaborated with sales team on conversion strategy refinement → **5% increase in conversion rates**
+- Maintained accurate sales records and reporting for data accuracy
 
 ---
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/manthan-singh-jantwal)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:manthanjantwaluk@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-34A853?style=for-the-badge&logo=whatsapp&logoColor=ffffff)](tel:+447887129565)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/manthan-singh-jantwal/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/singhm8755)
 
 ---
 
-**Currently available for graduate and junior data science roles across the UK.** 📍 Wolverhampton, UK | Graduate Visa valid until Aug 2028
+**📍 Coventry/Birmingham, UK | Graduate Visa (valid until Aug 2028, no sponsorship required)**
+
+**💡 Always interested in:** Data science challenges, ML engineering roles, fintech, e-commerce, and building scalable data solutions.
