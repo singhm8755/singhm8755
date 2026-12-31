@@ -1,12 +1,16 @@
-[![Manthan Singh Jantwal - Data Science & ML Engineering](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Manthan%20Singh%20Jantwal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=MSc%20Data%20Science%20%7C%20ML%20Engineering&descAlignY=58&descSize=15)](https://github.com/singhm8755)
+[![Manthan Singh Jantwal - Data Science & ML Engineering](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Manthan%20Singh%20Jantwal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=MSc%20Data%20Science%20Graduate%20%7C%20Junior%20Data%20Analyst%20%26%20Data%20Scientist&descAlignY=58&descSize=15)](https://github.com/singhm8755)
 
 ---
 
 ## 👋 About Me
 
-I'm a **Data Scientist & Machine Learning Engineer** based in the UK (Birmingham/Coventry) with an **MSc in Data Science** from Coventry University and hands-on experience building ML models, ETL pipelines, and analytics dashboards.
+I'm an **MSc Data Science graduate** (Coventry University) looking for **Junior Data Analyst / Junior Data Scientist** roles. My core stack is **Python, SQL, Power BI, Tableau and Excel**, with hands-on experience building analytics dashboards, ETL pipelines and machine learning models.
 
-I build **end-to-end ML solutions** that solve real business problems — from imbalanced classification and feature engineering to model deployment and measurable business impact.
+**📍 Birmingham/Coventry, UK — open to remote roles and roles anywhere in England**
+**🛂 Graduate Visa valid until Aug 2028 — no sponsorship required**
+**📧 [manthanjantwaluk@gmail.com](mailto:manthanjantwaluk@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/manthan-singh-jantwal-4372a6147/)**
+
+I build **end-to-end data solutions** that solve real business problems — from SQL analysis and dashboards to imbalanced classification, feature engineering and model deployment.
 
 **What I focus on:**
 - Predictive modeling & machine learning (ensemble methods, deep learning, risk scoring)
@@ -16,11 +20,23 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 - Class imbalance handling, threshold tuning, cost-sensitive learning
 - Python data science stack (pandas, scikit-learn, XGBoost, LSTM, Streamlit)
 
-**Currently available for:** Data Scientist, ML Engineer, Analytics Engineer, and junior/mid-level data science roles across the UK.
+**Currently available for:** Junior Data Analyst, Junior Data Scientist and related graduate/entry-level data roles across the UK (remote or England-based).
 
 ---
 
 ## 🎯 Featured Projects
+
+### 🛒 **CustomerIQ — End-to-End Customer Analytics Platform**
+**SQL analytics, segmentation, churn, CLV and forecasting on real retail data**
+
+- Built on **dunnhumby's Complete Journey** retail data (2,500 households, two years of transactions)
+- **SQL** analysis and customer **segmentation**, **churn prediction**, **customer lifetime value** modelling and sales **forecasting**
+- Campaign analysis with difference-in-differences, plus an **"ask your data"** feature that turns plain-English questions into safe, read-only SQL
+- Live Streamlit app with screenshots and a full README in the repository
+- **Stack**: Python, SQL, pandas, scikit-learn, Streamlit
+- **[View Repository](https://github.com/singhm8755/CustomerIQ)**
+
+---
 
 ### 📊 **Return Risk Prediction & Customer Lifetime Value** | MSc Dissertation
 **Predicting e-commerce returns + quantifying business impact**
@@ -50,25 +66,23 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 ---
 
 ### 🌍 **Air Quality Index Prediction**
-**Real-world environmental ML with 99.82% accuracy**
+**Flask app that predicts an Air Quality Index value from pollutant and weather readings**
 
-- Engineered **LSTM model** forecasting Air Quality Index metrics (RMSE < 12) with real-time API integration
-- Trained **Random Forest + Gradient Boosting** models on air quality datasets
-- **99.82% prediction accuracy** on pollution level classification
-- **Flask web deployment** for real-time inference and API integration
-- Feature importance analysis + model comparison on evaluation metrics
-- **Stack**: Python, scikit-learn, LSTM, Flask, pandas, NumPy
+- Trained regression model served through a **Flask** web app: enter pollutant readings (CO, NOx, NO2, benzene and sensor responses) plus temperature/humidity, get a predicted AQI value with its health category and advice
+- Model, scaler and feature list are versioned in the repo (`models/`) and loaded with joblib at startup
+- Evaluation methodology is being documented properly in the repository README — earlier headline accuracy figures have been removed until they can be substantiated with a stated train/test split and metric
+- **Stack**: Python, scikit-learn, Flask, pandas, NumPy
 - **[View Repository](https://github.com/singhm8755/air-quality-prediction)**
 
 ---
 
 ### 💳 **Loan Default Prediction Model**
-**Credit risk scoring with 88% accuracy**
+**PySpark MLlib pipeline for imbalanced credit-risk classification — and an honest lesson in metrics**
 
-- Built ensemble ML classifier predicting loan defaults with **88% accuracy** on financial datasets
-- Interactive risk-visualisation dashboard to support credit decisioning and risk scoring
-- Class-imbalanced data handling with performance metrics (precision, recall, ROC-AUC)
-- **Stack**: Python, scikit-learn, Tableau, SQL
+- Distributed **PySpark** pipeline over **67,463 loan records** comparing Logistic Regression, Random Forest and Gradient Boosting
+- The data is heavily imbalanced (~90% non-default), so headline accuracy (~90%) mostly reflects the majority class and is **misleading on its own** — ROC-AUC was ~0.51, close to chance, which the repository README discusses openly
+- Takeaway I can defend in an interview: for imbalanced problems, report ROC-AUC, precision and recall, not accuracy alone; next steps are class weighting/resampling and richer features
+- **Stack**: Python, PySpark, Spark MLlib, SQL
 - **[View Repository](https://github.com/singhm8755/loan-default-prediction)**
 
 ---
@@ -77,8 +91,8 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 **Scalable ETL for e-commerce data extraction**
 
 - Co-built a multi-tool web scraping platform with backend architecture, scraping engine and REST APIs
-- Deployed scalable ETL pipelines processing **100+ daily scrapes** with automated database sync
-- **95% accuracy** for real-time price comparison and e-commerce data extraction
+- Flask application with image/link extraction, SEO analysis, UK retailer price comparison, a history dashboard and analytics views backed by SQLite/SQLAlchemy
+- Usage is tracked in-app (scraping jobs, results counts, timestamps); volume/accuracy figures are only quoted where the app's own history data supports them
 - **Stack**: Python, REST APIs, Flask, databases, ETL/ELT pipelines
 - **[View Repository](https://github.com/singhm8755/multiscraper)**
 
@@ -122,13 +136,14 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 ---
 
 ### 📈 Visualization & BI
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000000)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=ffffff)
 ![Folium](https://img.shields.io/badge/Folium-77B900?style=for-the-badge&logoColor=ffffff)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=ffffff)
 ![Seaborn](https://img.shields.io/badge/Seaborn-44B78B?style=for-the-badge&logoColor=ffffff)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B4472C?style=for-the-badge&logo=microsoft-powerpoint&logoColor=ffffff)
 
-**Core Skills**: Dashboard design, geospatial visualization, statistical visualization, confusion matrices, ROC curves, business intelligence, data storytelling
+**Core Skills**: Power BI and Tableau dashboard design, Excel reporting, geospatial visualization, statistical visualization, confusion matrices, ROC curves, business intelligence, data storytelling
 
 ---
 
@@ -187,6 +202,6 @@ I build **end-to-end ML solutions** that solve real business problems — from i
 
 ---
 
-**📍 Coventry/Birmingham, UK | Graduate Visa (valid until Aug 2028, no sponsorship required)**
+**📍 Birmingham/Coventry, UK | Graduate Visa (valid until Aug 2028, no sponsorship required) | [manthanjantwaluk@gmail.com](mailto:manthanjantwaluk@gmail.com) | [LinkedIn](https://www.linkedin.com/in/manthan-singh-jantwal-4372a6147/)**
 
 **💡 Always interested in:** Data science challenges, ML engineering roles, fintech, e-commerce, geospatial analytics, and building scalable data solutions.
